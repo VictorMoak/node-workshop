@@ -3,6 +3,7 @@
 Repositório da oficina **Backend na Prática**: construção de uma API com **Node.js**, **NestJS** e **MongoDB**.
 
 **Duração:** 3 horas
+**Instrutor:** Victor Moak
 
 ---
 
